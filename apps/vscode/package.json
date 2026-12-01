@@ -1,0 +1,32 @@
+{
+  "name": "@codeport/vscode",
+  "displayName": "Codeport",
+  "description": "Use Codeport API and conversion tools from Visual Studio Code.",
+  "version": "0.1.0",
+  "publisher": "codeport",
+  "license": "UNLICENSED",
+  "engines": { "vscode": "^1.107.0" },
+  "categories": ["Other"],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "Codeport",
+      "properties": {
+        "codeport.apiUrl": { "type": "string", "default": "http://localhost:4000", "description": "Base URL for the Codeport API." }
+      }
+    },
+    "commands": [
+      { "command": "codeport.configureApiKey", "title": "Codeport: Configure API Key" },
+      { "command": "codeport.listGenerators", "title": "Codeport: List Generators" },
+      { "command": "codeport.inspectSource", "title": "Codeport: Inspect Website" },
+      { "command": "codeport.validateProject", "title": "Codeport: Validate Universal IR Project" }
+    ]
+  },
+  "scripts": {
+    "build": "esbuild src/extension.ts --bundle --external:vscode --platform=node --format=cjs --outfile=dist/extension.js",
+    "typecheck": "tsc --noEmit",
+    "package": "npm run build && vsce package"
+  },
+  "dependencies": { "@codeport/sdk": "workspace:*" },
+  "devDependencies": { "@types/node": "^22.19.15", "@types/vscode": "^1.146.0", "esbuild": "0.28.2", "typescript": "5.9.3", "@vscode/vsce": "3.8.0" }
+}

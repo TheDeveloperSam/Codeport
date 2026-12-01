@@ -1,0 +1,30 @@
+{
+  "name": "codeport",
+  "private": true,
+  "packageManager": "bun@1.4.5",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev --parallel",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck",
+    "db:generate": "bun run --cwd packages/database drizzle-kit generate --output json",
+    "api:openapi": "bun run apps/api/scripts/export-openapi.ts",
+    "sdk:generate": "bun run api:openapi && cd packages/sdk && bunx openapi-ts"
+  },
+  "devDependencies": {
+    "@hey-api/openapi-ts": "0.99.0",
+    "@playwright/test": "1.65.1",
+    "@types/bun": "1.4.5",
+    "axe-core": "4.14.1",
+    "prettier": "^3.6.2",
+    "turbo": "^2.5.8",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  },
+  "dependencies": {
+    "@neon/config": "1.14.8",
+    "@neon/env": "2.1.11"
+  }
+}

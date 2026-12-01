@@ -1,0 +1,15 @@
+{
+  "name": "@codeport/job-system",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "typecheck": "tsc --noEmit" },
+  "dependencies": {
+    "@codeport/database": "workspace:*",
+    "@codeport/generators": "workspace:*",
+    "@codeport/storage": "workspace:*",
+    "@codeport/universal-ir": "workspace:*",
+    "drizzle-orm": "rc",
+    "inngest": "4.27.0"
+  }
+}

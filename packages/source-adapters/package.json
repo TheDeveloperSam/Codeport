@@ -1,0 +1,20 @@
+{
+  "name": "@codeport/source-adapters",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@codeport/universal-ir": "workspace:*",
+    "@codeport/style-processing": "workspace:*",
+    "@mendable/firecrawl-js": "4.57.0",
+    "cheerio": "1.2.0",
+    "domhandler": "5.0.3"
+  }
+}

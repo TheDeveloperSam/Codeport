@@ -1,0 +1,5 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": { "types": ["vscode", "node"], "lib": ["ESNext", "DOM"], "noEmit": true },
+  "include": ["src/**/*.ts"]
+}

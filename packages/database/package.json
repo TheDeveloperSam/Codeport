@@ -1,0 +1,19 @@
+{
+  "name": "@codeport/database",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate --output json"
+  },
+  "dependencies": {
+    "drizzle-orm": "rc",
+    "postgres": "4.2.0"
+  },
+  "devDependencies": {
+    "drizzle-kit": "rc"
+  }
+}

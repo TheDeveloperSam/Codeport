@@ -1,0 +1,12 @@
+{
+  "name": "@codeport/auth",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "dependencies": {
+    "@codeport/database": "workspace:*",
+    "@better-auth/drizzle-adapter": "1.7.29",
+    "@better-auth/infra": "0.4.31",
+    "better-auth": "1.7.29"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "@codeport/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --env-file=../../.env --watch src/index.ts",
+    "build": "bun build src/index.ts --target=bun --outdir=dist",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@codeport/auth": "workspace:*",
+    "@codeport/asset-processing": "workspace:*",
+    "@codeport/component-processing": "workspace:*",
+    "@codeport/database": "workspace:*",
+    "@codeport/generators": "workspace:*",
+    "@codeport/job-system": "workspace:*",
+    "@codeport/source-adapters": "workspace:*",
+    "@codeport/style-processing": "workspace:*",
+    "@codeport/storage": "workspace:*",
+    "@codeport/target-registry": "workspace:*",
+    "@codeport/universal-ir": "workspace:*",
+    "@codeport/validation": "workspace:*",
+    "@fastify/cors": "11.4.3",
+    "@fastify/rate-limit": "11.3.0",
+    "@fastify/swagger": "^9.5.1",
+    "@fastify/swagger-ui": "^5.2.3",
+    "@sentry/node": "11.21.0",
+    "drizzle-orm": "rc",
+    "inngest": "4.27.0",
+    "fastify": "^5.6.2",
+    "jose": "6.2.19",
+    "zod": "^4.1.12"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@codeport/asset-processing",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "typecheck": "tsc --noEmit", "test": "vitest run" },
+  "dependencies": {
+    "sharp": "0.35.6",
+    "svgo": "4.1.0"
+  },
+  "devDependencies": {
+    "@types/pixelmatch": "5.2.6",
+    "pixelmatch": "8.0.0"
+  }
+}

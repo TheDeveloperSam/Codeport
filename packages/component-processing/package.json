@@ -1,0 +1,10 @@
+{
+  "name": "@codeport/component-processing",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "typecheck": "tsc --noEmit", "test": "vitest run" },
+  "dependencies": { "@codeport/universal-ir": "workspace:*" },
+  "devDependencies": { "vitest": "^3.2.4" }
+}
