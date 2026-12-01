@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" role="img" aria-labelledby="title">
+  <title id="title">Codeport</title>
+  <defs>
+    <linearGradient id="mark" x1="24" y1="28" x2="120" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#71F0C8"/>
+      <stop offset="1" stop-color="#7C8CFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="144" height="144" rx="34" fill="#101522"/>
+  <path d="m49 43-27 29 27 29M95 43l27 29-27 29M84 32 60 112" fill="none" stroke="url(#mark)" stroke-linecap="round" stroke-linejoin="round" stroke-width="10"/>
+  <circle cx="72" cy="72" r="4.5" fill="#F4F7FF"/>
+</svg>
